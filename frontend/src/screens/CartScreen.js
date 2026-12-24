@@ -1,0 +1,3 @@
+import {View,Text,TextInput,Button,StyleSheet} from 'react-native';
+import {useEffect,useState} from 'react';import {getCart} from '../services/api';export default function CartScreen(){const [c,setC]=useState(null);useEffect(()=>{getCart().then(setC)},[]);return <View style={s.c}><Text style={s.h}>Cart</Text>{c?.items?.map(i=><Text key={i.product_id}>{i.name} x{i.quantity} — ₹{i.price*i.quantity} ({i.platform})</Text>)}<Text>Total (mock): ₹{c?.total||0}</Text><Text>Checkout automatic ga avvadu. Product link open chesi meeru confirm chesi pay cheyyandi.</Text></View>;}
+const s=StyleSheet.create({c:{flex:1,padding:20,gap:10},h:{fontSize:22,fontWeight:'bold'},i:{borderWidth:1,padding:10,borderRadius:8}});

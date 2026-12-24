@@ -1,0 +1,3 @@
+import {View,Text,TextInput,Button,StyleSheet} from 'react-native';
+import {useState} from 'react';import {search} from '../services/api';export default function SearchScreen(){const [q,setQ]=useState('');const [r,setR]=useState([]);return <View style={s.c}><Text style={s.h}>Product Search</Text><TextInput style={s.i} value={q} onChangeText={setQ} placeholder='milk'/><Button title='Search' onPress={async()=>setR(await search(q))}/>{r.map(p=><Text key={p.id}>{p.platform}: {p.brand} {p.name} {p.quantity}{p.unit} ₹{p.price} (mock)</Text>)}</View>;}
+const s=StyleSheet.create({c:{flex:1,padding:20,gap:10},h:{fontSize:22,fontWeight:'bold'},i:{borderWidth:1,padding:10,borderRadius:8}});
