@@ -59,3 +59,7 @@ Backend munduga run avuthu undali (localhost:8000).
 
 ## Next Steps (mee confirmation tarvata)
 1. Gemini key tho smart parsing  2. Voice input  3. Official platform API unte okkokka integration
+
+## Update: Lowest price first + official redirect
+- Comparison results are sorted lowest price first (price + delivery fee), cheapest marked.
+- Each product has an official website search link (Blinkit/Zepto/BigBasket). Open it, set your location there to see real stock/price, then Add to Cart on the official site. Demo prices are mock only.
